@@ -3,8 +3,11 @@ O diagrama descreve um sistema de compras com atores e interações. Aqui está 
 O sistema de compras é representado por um retângulo central, e os atores que interagem com o sistema são:
 
 "Usuario" (Usuário)
+
 "Administrador" (Administrador)
+
 "SistemaExterno" (Sistema Externo)
+
 As interações entre o ator "Usuario" e o sistema incluem:
 
 Planejamento das Compras
